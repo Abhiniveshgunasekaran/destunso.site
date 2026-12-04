@@ -1,0 +1,8 @@
+Fonts served with destunso.com (self-hosted, no calls to Google Fonts)
+
+KrewXFont-Regular.ttf          Michroma, Copyright 2011 The Michroma Project Authors
+roboto-latin(-ext).woff2       Roboto, Copyright 2011 The Roboto Project Authors
+jetbrains-mono-latin(-ext).woff2  JetBrains Mono, Copyright 2020 The JetBrains Mono Project Authors
+
+All three are licensed under the SIL Open Font License, Version 1.1 (see OFL.txt).
+KrewXFont-Regular.ttf is Michroma under another file name; the font itself is unchanged.
