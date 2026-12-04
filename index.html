@@ -906,7 +906,7 @@
       <p class="lead reveal d1">Products of our own, alongside solutions for partners with complicated problems.</p>
       <div class="kx-card glass reveal">
         <div class="kx-info">
-          <span class="status"><span class="ping"></span><span id="kxStatus">Launched · 1 December 2026</span></span>
+          <span class="status"><span class="ping"></span><span id="kxStatus">Launching · 1 January 2027</span></span>
           <div class="pname">Krew<b>X</b></div>
           <p class="ptag">The ride-aware platform for motorcycle riding communities in India.</p>
           <ul class="feat">
@@ -1188,7 +1188,7 @@
   // Left empty, "Send brief" opens the visitor's own e-mail app with the brief filled in.
   const FORM_ENDPOINT = '';
   const EMAIL = 'contact@destunso.com';
-  const LAUNCH = new Date('2026-12-01T00:00:00+05:30'); // KrewX public launch, IST
+  const LAUNCH = new Date('2027-01-01T00:00:00+05:30'); // KrewX public launch, IST
 
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -1509,8 +1509,8 @@
   /* ---------- KrewX launch state ---------- */
   const kx = () => {
     const ms = LAUNCH - Date.now();
-    if (ms <= 0) { $('#kxStatus').textContent = 'Launched · 1 December 2026'; $('#count').hidden = true; $('#getApp').hidden = false; return false; }
-    $('#kxStatus').textContent = 'Launching · 1 December 2026'; $('#count').hidden = false; $('#getApp').hidden = true;
+    if (ms <= 0) { $('#kxStatus').textContent = 'Launched · 1 January 2027'; $('#count').hidden = true; $('#getApp').hidden = false; return false; }
+    $('#kxStatus').textContent = 'Launching · 1 January 2027'; $('#count').hidden = false; $('#getApp').hidden = true;
     const s = Math.floor(ms / 1000);
     $('#cd-d').textContent = Math.floor(s / 86400); $('#cd-h').textContent = pad(Math.floor(s % 86400 / 3600)); $('#cd-m').textContent = pad(Math.floor(s % 3600 / 60)); $('#cd-s').textContent = pad(s % 60);
     return true;
